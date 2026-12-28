@@ -1,0 +1,11 @@
+{
+  "name": "gillesto66/feries-uemoa",
+  "description": "Jours fériés et jours ouvrés du Bénin et des 7 autres pays de l'UEMOA, fêtes musulmanes calculées et marquées comme prévisionnelles. Sans dépendance.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["jours-feries", "holidays", "business-days", "uemoa", "benin", "senegal", "togo", "hijri", "tabaski"],
+  "authors": [{ "name": "Gilles MEDENOU" }],
+  "require": { "php": ">=8.1", "ext-json": "*" },
+  "autoload": { "psr-4": { "Gillesto66\\FeriesUemoa\\": "src/" } },
+  "scripts": { "test": "php tests/executer.php" }
+}
